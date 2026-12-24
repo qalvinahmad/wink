@@ -4,7 +4,9 @@
 
 <p align="center">A simple, friendly egg timer for Android. Choose the egg size, how done you want it, and the water temperature, and Wink works out the cooking time.</p>
 
-<p align="center"><img src="assets/promo.gif" width="720" alt="Wink promo"></p>
+<p align="center"><img src="promo.gif" width="720" alt="Wink promo"></p>
+
+<p align="center"><a href="assets/promo.mp4">Watch the video</a></p>
 
 > This is a public showcase. The source code is kept in a private repository; see [Source code](#source-code).
 
