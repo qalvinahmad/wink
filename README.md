@@ -10,6 +10,8 @@
 
 > This is a public showcase. The source code is kept in a private repository; see [Source code](#source-code).
 
+**[Live demo](https://wink-egg-timer.vercel.app)**
+
 ## Highlights
 
 | | |
@@ -47,6 +49,11 @@
 | Localization | flutter_localizations, intl (23 languages) |
 | Monetization | Google Mobile Ads, connectivity_plus |
 | Platform | Android |
+
+## Documentation
+
+- [Documentation](docs/README.md): features, platforms and how to try it
+- [Changelog](CHANGELOG.md): what changed and when
 
 ## Source code
 
